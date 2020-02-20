@@ -115,7 +115,7 @@ erdpy call address-of-the-contract --function="mint(address,uint256)" --caller="
 Example:
 
 ```
-erdpy call 000000000000000005001d80d94d25a77b5a9a6295d260e3c0e4b53ee8cbb39d --function="mint(address,uint256)" --caller="8eb27b2bcaedc6de11793cf0625a4f8d64bf7ac84753a0b6c5d6ceb2be7eb39d" --pem="alice.pem" --proxy="https://wallet-api.elrond.com" --arguments 100 0xc2981474860ebd42f9da812a41dcace8a0c2fdac52e3a66a45603821ca4c6d43
+erdpy call 000000000000000005001d80d94d25a77b5a9a6295d260e3c0e4b53ee8cbb39d --function="mint(address,uint256)" --caller="8eb27b2bcaedc6de11793cf0625a4f8d64bf7ac84753a0b6c5d6ceb2be7eb39d" --pem="alice.pem" --proxy="https://wallet-api.elrond.com" --arguments 0xc2981474860ebd42f9da812a41dcace8a0c2fdac52e3a66a45603821ca4c6d43 100
 ```
 
 ## Using Elrond IDE
