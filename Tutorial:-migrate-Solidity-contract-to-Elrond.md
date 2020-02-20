@@ -4,6 +4,8 @@ Make sure you have latest version of `erdpy` installed. Follow the installation 
 
 ## Using the command line tools
 
+### Code and build
+
 Create a new folder and add a Solidity contract in it. For example the [Subcurrency / Coin contract](https://solidity.readthedocs.io/en/v0.5.10/introduction-to-smart-contracts.html#subcurrency-example):
 
 ```
@@ -84,6 +86,12 @@ Then, in the command line, run the interaction:
 ```
 python3 -m mycoin
 ```
+
+Inspect the output.
+
+### Deploy the contract on testnet
+
+TODO
 
 ## Using Elrond IDE
 
