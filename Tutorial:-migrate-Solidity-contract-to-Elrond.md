@@ -91,6 +91,19 @@ Inspect the output.
 
 ### Deploy the contract on testnet
 
+In order to deploy the contract on Elrond Testnet, make sure it is built and issue the following command:
+
+```
+cd mycoint
+erdpy deploy --owner="address-hex-encoded" --pem="path-to-pem-file" --proxy="https://wallet-api.elrond.com"
+```
+
+Example:
+
+```
+erdpy deploy ./examples/hello --owner="8eb27b2bcaedc6de11793cf0625a4f8d64bf7ac84753a0b6c5d6ceb2be7eb39d" --pem="alice.pem" --proxy="https://wallet-api.elrond.com"
+```
+
 TODO
 
 ## Using Elrond IDE
