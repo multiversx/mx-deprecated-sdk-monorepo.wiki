@@ -34,7 +34,6 @@ This is because SOLL compiler does not have yet a full support for Solidity. Ent
 
 ```
 $ mkdir myinteractions
-$ cd myinteractions
 $ touch mycoin.py
 ```
 
