@@ -13,7 +13,7 @@ erdpy new --template="simple-counter" --directory="./examples" mycounter
 #### Build the project:
 
 ```
-erdpy --verbose build ./examples/myconter
+erdpy --verbose build ./examples/mycounter
 ```
 
 #### Deploy the contract:
